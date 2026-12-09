@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 06:15 UTC",
+  "updated": "2026-12-09 06:25 UTC",
   "total": 31,
   "wins": 9,
   "losses": 22,
@@ -229,9 +229,9 @@
   ],
   "balance": {
     "usdt_free": 41.21,
-    "total_usd": 446.11,
+    "total_usd": 446.41,
     "can_trade": true,
-    "snap_ts": "2026-12-09T05:18:00.966262+00:00",
+    "snap_ts": "2026-12-09T06:18:00.979641+00:00",
     "holdings": [
       {
         "asset": "USDT",
@@ -239,7 +239,7 @@
       },
       {
         "asset": "BTC",
-        "usd_value": 132.44
+        "usd_value": 132.67
       },
       {
         "asset": "USDC",
@@ -251,7 +251,7 @@
       },
       {
         "asset": "BNB",
-        "usd_value": 23.08
+        "usd_value": 23.16
       }
     ]
   },
